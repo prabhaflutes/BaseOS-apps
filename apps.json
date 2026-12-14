@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "id": "hello",
+      "name": "HelloApp",
+      "ver": "1.0.0",
+      "size": 250000,
+      "file": "hello.bin",
+      "url": "https://raw.githubusercontent.com/prabhaflutes/baseos-apps/main/hello.bin"
+    }
+  ]
+}

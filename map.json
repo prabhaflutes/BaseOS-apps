@@ -1,0 +1,13 @@
+{
+  "maps": [
+    {
+      "name": "Bihar",
+      "file": "bihar.vec",
+      "minLat": 24.20,
+      "maxLat": 27.60,
+      "minLon": 83.30,
+      "maxLon": 88.30,
+      "url": "https://raw.githubusercontent.com/prabhaflutes/BaseOS-apps/main/bihar.vec"
+    }
+  ]
+}

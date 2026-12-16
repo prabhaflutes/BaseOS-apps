@@ -1,12 +1,11 @@
 {
   "apps": [
     {
-      "id": "hello",
-      "name": "HelloApp",
-      "ver": "1.0.0",
-      "size": 250000,
-      "file": "hello.bin",
-      "url": "https://raw.githubusercontent.com/prabhaflutes/baseos-apps/main/hello.bin"
+      "name": "Map",
+      "file": "map.bin",
+      "version": "1.2.0",
+      "size": 0,
+      "url": "https://raw.githubusercontent.com/prabhaflutes/BaseOS-apps/main/map.bin"
     }
   ]
 }
